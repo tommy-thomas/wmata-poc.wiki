@@ -6,9 +6,9 @@
 * A table is rendered based on a request to the API using the station _**Code**_ retrieved from the stations API call.
 
 ## Data Types
-* Request Data: Station data is retrieved when the app loads. Arrival data is retrieved by passing a station  _**Code**_ to the backend service.
-* Response Data: Station details, including the full station name and arrival details including the destination and predicted time before the next arrival.
-* Cache: Arrival response are cached locally in a Map() datastructure. Polling is used to to check for data changes.
+* _**Request Data:**_ Station data is retrieved when the app loads. Arrival data is retrieved by passing a station  _**Code**_ to the backend service.
+* _**Response Data:**_ Station details, including the full station name and arrival details including the destination and predicted time before the next arrival.
+*_** Cache:**_ Arrival response are cached locally in a Map() datastructure. Polling is used to to check for data changes.
 
 ## Service Interactions
 * UI Auto populates stations when the app loads.
