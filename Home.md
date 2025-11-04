@@ -7,13 +7,13 @@
 
 ## Data Types
 * _**Request Data:**_ Station data is retrieved when the app loads. Arrival data is retrieved by passing a station  _**Code**_ to the backend service.
-* _**Response Data:**_ Station details, including the full station name and arrival details including the destination and predicted time before the next arrival.
-* _**Cache:**_ Arrival response are cached locally in a Map() datastructure. Polling is used to to check for data changes.
+* _**Response Data:**_ Station details, including the full station name and arrival details, including the destination and predicted time before the next arrival.
+* _**Cache:**_ Arrival response are cached locally in a Map() data structure. Polling is used to check for changes in data.
 
 ## Service Interactions
-* UI Auto populates stations when the app loads.
-* Makes a call to the WMATAService with selected Code from stations.
+* UI Auto-populates stations when the app loads.
+* Makes a call to the WMATAService with the selected Code from stations.
 
 ## Expected Usage
-* UI provides look up funcionality for predcicted times of train arrivals.
+* UI provides look-up functionality for predicted times of train arrivals.
 * WMATAService backend service handles queries.
