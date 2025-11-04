@@ -1,6 +1,6 @@
 # Overview
 
-The Arrivals component was refactored, and all composables were created using Claude AI once I achieved a working app.
+The Arrivals component was refactored, and the LoadingState component and composables were created using Claude AI once I achieved a working app.
 
 ## Description
 * Provides predicted train arrivals based on a selected station using the Washington Area Metro Transit Authority API.
