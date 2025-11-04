@@ -1,1 +1,19 @@
-Welcome to the wmata-poc wiki!
+# Overview
+
+## Description
+* Provides predicted train arrivals based on a selected station using the Washington Area Metro Transit Authority API.
+* A user selects a station from a list of stations returned from a request to the API.
+* A table is rendered based on a request to the API using the station _**Code**_ retrieved from the stations API call.
+
+## Data Types
+* Request Data: Station data is retrieved when the app loads. Arrival data is retrieved by passing a station  _**Code**_ to the backend service.
+* Response Data: Station details, including the full station name and arrival details including the destination and predicted time before the next arrival.
+* Cache: Arrival response are cached locally in a Map() datastructure. Polling is used to to check for data changes.
+
+## Service Interactions
+* UI Auto populates stations when the app loads.
+* Makes a call to the WMATAService with selected Code from stations.
+
+## Expected Usage
+* UI provides look up funcionality for predcicted times of train arrivals.
+* WMATAService backend service handles queries.
